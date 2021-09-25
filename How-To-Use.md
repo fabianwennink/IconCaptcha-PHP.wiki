@@ -1,6 +1,8 @@
 ## Requirements
 * __PHP__ >= __5.6__ with <a href="https://www.php.net/manual/en/book.image.php" target="_blank" rel="nofollow noreferrer noopener">GD</a> extension enabled.
-* __jQuery__ >= __1.12.3__ _(only required when using the jQuery implementation - see 'Usage' section below)_
+* __jQuery__ >= __1.12.4__
+
+_Note: It's recommended to use the **latest available version** of jQuery instead of the minimum version of 1.12.4. The jQuery library is **only required when using the jQuery implementation** - see 'Usage' section below._
 
 ## Download
 
@@ -97,7 +99,7 @@ To initialize IconCaptcha on the client-side, the following code should be added
 </script>
 ```
 
-_When using the jQuery implementation, add the following script to your page to load the jQuery library._
+_When using the jQuery implementation, add the following script to your page to load the jQuery library. Visit the jQuery website to get the latest version information._
 
 ```html
 <script src="//ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
