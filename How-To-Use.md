@@ -1,8 +1,10 @@
 ## Requirements
-* __PHP__ >= __5.6__ with <a href="https://www.php.net/manual/en/book.image.php" target="_blank" rel="nofollow noreferrer noopener">GD</a> extension enabled.
+* __PHP__ >= __5.6__ with the <a href="https://www.php.net/manual/en/book.image.php" target="_blank" rel="nofollow noreferrer noopener">GD</a> extension installed and enabled.
+
+**If using the jQuery implementation _(optional)_:**
 * __jQuery__ >= __1.12.4__
 
-_Note: It's recommended to use the **latest available version** of jQuery instead of the minimum version of 1.12.4. The jQuery library is **only required when using the jQuery implementation** - see 'Usage' section below._
+_Note: It's recommended to use the **[latest available version](https://jquery.com/download)** of jQuery instead of the minimum version of 1.12.4. The jQuery library is **only required when using the jQuery implementation** - see 'Usage' section below._
 
 ## Download
 
@@ -293,8 +295,14 @@ Events will be triggered at various point in the client-side code. You can use a
 | `refreshed` | Fires when the user selected an incorrect icon and IconCaptcha is done refreshing it's challenge. |
 | `timeout` | Fires when the user made too many incorrect selections and the captcha is in timeout mode for a period of time. |
 | `invalidated` | Fires when the IconCaptcha invalidated itself after a period of time without user interaction. |
+| `reset` | Fires when the a captcha instance was manually reset using the `reset` function. |
 | `success` | Fires when the user selected the correct icon. |
 | `error` | Fires when the user selected the incorrect icon. |
+
+## Reset a captcha instance
+It is possible to manually reset a specific captcha instance, and even every captcha instance present on the webpage.   
+
+To do so, simply call the `IconCaptcha.reset()` function from within your custom JavaScript code. This will reset every rendered captcha instance on the page. If you only wish to target a specific instance, pass the instance identifier _(a `number`, going up from `1` to the maximum number of instances rendered on the page)_ to the reset function: `IconCaptcha.reset(1)`.
 
 ## Custom Themes
 
