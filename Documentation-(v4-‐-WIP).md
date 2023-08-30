@@ -163,7 +163,7 @@ If you wisht to use jQuery, make sure that the jQuery library is loaded **before
 
 ___
 
-## Options
+## Configuration
 
 The following options allow you to customize IconCaptcha to your liking. All the options are __optional__, however you might still want to take a look at the ```captchaAjaxFile``` option and make sure the path is set correctly.
 
@@ -187,7 +187,7 @@ Note: Every dot (.) in the Option value means it's a level deeper (nested array)
 | `attempts.timeout` | The time _(in seconds)_ the user must wait before being able to use the captcha again, after reaching the set amount of wrong selections (`attempts.amount`). Set to `0` to disable the timeout function completely. | `30` |
 | `token` | If the CSRF token security feature should be used or not. When enabled, a hidden input field `<input type="hidden" name="_iconcaptcha-token" value="<?= IconCaptcha::token() ?>"/>` should be included in the form in which the captcha holder element is located (see the 'HTML form' in the 'Usage' section above). Optional, but highly recommended to leave enabled. | `true` |
 
-### JavaScript / jQuery
+### JavaScript
 
 Note: Every dot (.) in the Option value means it's a level deeper (nested object).
 
@@ -205,11 +205,17 @@ Note: Every dot (.) in the Option value means it's a level deeper (nested object
 | `security.invalidateTime` | The time _(in milliseconds)_ after which an initialized captcha will automatically invalidate and reset itself. Set to `0` to disable. | `1000 * 60 * 2` |
 | `messages` | See the 'Javascript / jQuery' message options in the 'Messages' section below. |
 
-## Messages
-The following strings will be used by IconCaptcha, and can be changed / translated to your liking.
+___
 
-### Javascript / jQuery
-See the JavaScript / jQuery implementation example at the 'Usage' section to see how to set these messages.
+## Database
+TODO
+___
+
+## Messages
+The following strings will be used by IconCaptcha, and can be changed to your liking.
+
+### Javascript
+See the JavaScript implementation example at the 'Usage' section to see how to set these messages.
 
 | Message | Default value |
 | ------ | ------ |
@@ -217,35 +223,10 @@ See the JavaScript / jQuery implementation example at the 'Usage' section to see
 | `messages.correct` | Verification complete. |
 | `messages.incorrect.title` | Uh oh. |
 | `messages.incorrect.subtitle` | You've selected the wrong image. |
-| `messages.timeout.title` | Please wait 60 sec. |
+| `messages.timeout.title` | Please wait. |
 | `messages.timeout.subtitle` | You made too many incorrect selections. |
 | `messages.initialization.verify` | Verify that you are human. |
 | `messages.initialization.loading` | Loading challenge... |
-
-```html
-<script type="text/javascript">
-    document.addEventListener('DOMContentLoaded', function() {
-        IconCaptcha.init('.iconcaptcha-holder', {
-            messages: {
-                initialization: {
-                    verify: 'Verify that you are human.',
-                    loading: 'Loading challenge...'
-                },
-                header: 'Select the image displayed the <u>least</u> amount of times',
-                correct: 'Verification complete.',
-                incorrect: {
-                    title: 'Uh oh.',
-                    subtitle: "You've selected the wrong image."
-                },
-                timeout: {
-                    title: 'Please wait 60 sec.',
-                    subtitle: 'You made too many incorrect selections.'
-                }
-            }
-        });
-    });
-</script>
-```
 
 ___
 
@@ -264,10 +245,16 @@ Events will be triggered at various point in the client-side code. You can use a
 | `success` | Fires when the user selected the correct icon. |
 | `error` | Fires when the user selected the incorrect icon. |
 
-## Reset a captcha instance
-It is possible to manually reset a specific captcha instance, and even every captcha instance present on the webpage.   
+## Hooks
+TODO
 
-To do so, simply call the `IconCaptcha.reset()` function from within your custom JavaScript code. This will reset every rendered captcha instance on the page. If you only wish to target a specific instance, pass the instance identifier _(a `number`, going up from `1` to the maximum number of instances rendered on the page)_ to the reset function: `IconCaptcha.reset(1)`.
+## Reset a widget
+It is possible to manually reset a specific captcha widget, and even every captcha widget present on the webpage.   
+
+To do so, simply call the `IconCaptcha.reset()` function from within your custom JavaScript code. This will reset every rendered widget on the page. If you only wish to target a specific widget, pass the widget identifier to the reset function, e.g. `IconCaptcha.reset('5fd3c68181999b447d4c89df5818e8e3ed9142dc')`.
+
+## Validation errors
+TODO
 
 ## Custom Themes
 
