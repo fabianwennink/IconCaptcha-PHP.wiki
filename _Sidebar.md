@@ -1,0 +1,5 @@
+- [Requirements](How-To-Use#requirements)
+- [Download](How-To-Use#download)
+- [Usage](How-To-Use#usage)
+- [Configuration](How-To-Use#options)
+- [Themes](How-To-Use#custom-themes)
