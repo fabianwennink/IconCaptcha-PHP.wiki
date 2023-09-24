@@ -7,8 +7,13 @@
 
 ### Database support
 In order to use one of the provided database storage drivers, ensure these requirements are met.
-* Have the [PDO extension](https://www.php.net/manual/en/book.pdo.php).
+* Have the [PDO extension](https://www.php.net/manual/en/book.pdo.php) installed.
 * Have the required [PDO driver](https://www.php.net/manual/en/pdo.drivers.php) for your database type installed and enabled.   
+    * For MySQL: [Driver](https://www.php.net/manual/en/ref.pdo-mysql.php)
+    * For PostgreSQL: [Driver](https://www.php.net/manual/en/ref.pdo-pgsql.php)
+    * For SQLite: [Driver](https://www.php.net/manual/en/ref.pdo-sqlite.php)
+    * For SQL Server: [Driver](https://www.php.net/manual/en/ref.pdo-sqlsrv.php) or [ODBC driver](https://www.php.net/manual/en/ref.pdo-odbc.php)
+
 
 ## Installation
 
