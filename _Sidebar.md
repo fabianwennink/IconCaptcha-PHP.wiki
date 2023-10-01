@@ -11,5 +11,6 @@ IconCaptcha 4 (wip)
 - [Configuration](Configuration)
    - [PHP](Configuration#php)
    - [Javascript](Configuration#javascript)
+- [Hooks & Events](Hooks-&-Events)
 - [Themes](Themes)
 
