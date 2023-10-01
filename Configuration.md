@@ -294,7 +294,7 @@ This option specifies the generator class to use for creating challenge images. 
 
 The GD generator is located at `\IconCaptcha\Challenge\Generators\GD::class`, and the Imagick generator is located at `\IconCaptcha\Challenge\Generators\Imagick::class`.
 
-If you wish to create your own generator, ensure that your custom generator class extends the `AbstractImageGenerator` class and implements all required functions.
+If you wish to create your own generator, please refer to the [Challenge Generator](Challenge-Generator#custom-generator) wiki page for instructions.
 
 <table>
   <tr>
