@@ -191,24 +191,6 @@ See the JavaScript implementation example at the 'Usage' section to see how to s
 
 ___
 
-## Events
-Events will be triggered at various point in the client-side code. You can use a custom script to hook into the events and execute your own code if necessary.
-**Note that you should not rely on these events, as these are purely client-side and can be triggered manually by attackers. ALWAYS PERFORM THE SERVER-SIDE VALIDATION!**
-
-| Event | Description |
-| ------ | ------ |
-| `init` | Fires when the IconCaptcha has been fully built and the image details have been requested from the server. |
-| `selected` | Fires when the user selects an icon, regardless of if the icon is correct or not. |
-| `refreshed` | Fires when the user selected an incorrect icon and IconCaptcha is done refreshing it's challenge. |
-| `timeout` | Fires when the user made too many incorrect selections and the captcha is in timeout mode for a period of time. |
-| `invalidated` | Fires when the IconCaptcha invalidated itself after a period of time without user interaction. |
-| `reset` | Fires when the a captcha instance was manually reset using the `reset` function. |
-| `success` | Fires when the user selected the correct icon. |
-| `error` | Fires when the user selected the incorrect icon. |
-
-## Hooks
-TODO
-
 ## Reset a widget
 It is possible to manually reset a specific captcha widget, and even every captcha widget present on the webpage.   
 
