@@ -172,25 +172,6 @@ ___
 TODO
 ___
 
-## Messages
-The following strings will be used by IconCaptcha, and can be changed to your liking.
-
-### Javascript
-See the JavaScript implementation example at the 'Usage' section to see how to set these messages.
-
-| Message | Default value |
-| ------ | ------ |
-| `messages.header` | Select the image displayed the `<u>least</u>` amount of times |
-| `messages.correct` | Verification complete. |
-| `messages.incorrect.title` | Uh oh. |
-| `messages.incorrect.subtitle` | You've selected the wrong image. |
-| `messages.timeout.title` | Please wait. |
-| `messages.timeout.subtitle` | You made too many incorrect selections. |
-| `messages.initialization.verify` | Verify that you are human. |
-| `messages.initialization.loading` | Loading challenge... |
-
-___
-
 ## Reset a widget
 It is possible to manually reset a specific captcha widget, and even every captcha widget present on the webpage.   
 
