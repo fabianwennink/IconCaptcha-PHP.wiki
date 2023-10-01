@@ -13,4 +13,4 @@ IconCaptcha 4 (wip)
    - [Javascript](Configuration#javascript)
 - [Hooks & Events](Hooks-&-Events)
 - [Themes](Themes)
-
+- [Localization](Localization)
