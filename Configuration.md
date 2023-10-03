@@ -611,9 +611,9 @@ This option specifies the maximum time in seconds to cache CORS preflight reques
 
 ## Javascript
 
-#### general.validationPath
+#### general.endpoint
 
-This option specifies the route/URL to captcha-request.php. Make sure you use the correct URL, otherwise no challenge can be requested from the server.
+This option specifies the URL to the server endpoint responsible for captcha challenges. Ensure it is correctly configured to enable challenge requests from the server.
 
 <table>
   <tr>
@@ -627,7 +627,7 @@ This option specifies the route/URL to captcha-request.php. Make sure you use th
 </table>
 
 #### general.fontFamily
-This option specifies the font family used by the captcha. Leaving this blank will default the captcha to using the page font family.
+This option allows you to set the font family used by the widget. Leaving it blank will result in the widget using the default font family of the webpage where it is embedded.
 
 <table>
   <tr>
@@ -661,9 +661,9 @@ Control the visibility of the widget's credits element. The credits section, dis
   </tr>
 </table>
 
-#### security.clickDelay
+#### security.interactionDelay
 
-This option specifies the duration, in milliseconds, during which the visitor cannot interact with the challenge. This delay is implemented to counteract bots that instantly click on the captcha widget. To disable this click delay, set the option to `0`.
+This option specifies the duration, in milliseconds, during which user interaction with the captcha challenge is disabled. This delay is implemented to counteract bots that attempt to interact with the captcha immediately after it appears. To disable this click delay, set the option to `0`.
 
 <table>
   <tr>
@@ -680,24 +680,9 @@ This option specifies the duration, in milliseconds, during which the visitor ca
   </tr>
 </table>
 
-#### security.hoverDetection
+#### security.hoverProtection
 
-This option specifies whether hover-click protection should be activated. When enabled, clicking events on the challenge will be disregarded until the cursor hovers over the captcha challenge area.
-
-<table>
-  <tr>
-    <th>Expected value type</th>
-    <td><code>boolean</code></td>
-  </tr>
-  <tr>
-    <th>Default value</th>
-    <td><code>true</code></td>
-  </tr>
-</table>
-
-#### security.enableInitialMessage
-
-This option specifies whether to display the initial 'verify that you are human' screen, requiring the visitor to initiate the captcha. Enabling this feature enhances security and prevents additional server load. To immediately load a new challenge from the server upon page load, set this option to `false`. Note that this is not recommended.
+This option determines whether hover-click protection should be activated. When enabled, clicking events on the captcha challenge will be disregarded until the cursor hovers over the challenge area, helping to prevent automated interactions.
 
 <table>
   <tr>
@@ -710,9 +695,24 @@ This option specifies whether to display the initial 'verify that you are human'
   </tr>
 </table>
 
-#### security.initializeDelay
+#### security.displayInitialMessage
 
-This option specifies the delay in milliseconds between the visitor initializing the widget and the captcha requesting a challenge from the server. A loading indicator will be displayed in the widget during this period. To disable this delay, set this option to `0`. It's important to note that this option is disregarded when `security.enableInitialMessage` is configured as `false`.
+This option specifies whether to display the initial 'verify that you are human' screen to the visitor, requiring them to initialize the captcha. Enabling this feature enhances security by ensuring that a user interacts with the captcha, and also helps reduce server load. To immediately load a challenge from the server upon page load, set this option to `false`. Note that disabling this feature is not recommended.
+
+<table>
+  <tr>
+    <th>Expected value type</th>
+    <td><code>boolean</code></td>
+  </tr>
+  <tr>
+    <th>Default value</th>
+    <td><code>true</code></td>
+  </tr>
+</table>
+
+#### security.initializationDelay
+
+This option specifies the delay in milliseconds between the visitor initializing the widget and the captcha requesting a challenge from the server. During this period, a loading indicator will be displayed in the widget. To disable this delay and load the challenge immediately, set this option to `0`. Please note that this option is disregarded when `security.displayInitialMessage` is configured as `false`.
 
 <table>
   <tr>
@@ -729,9 +729,9 @@ This option specifies the delay in milliseconds between the visitor initializing
   </tr>
 </table>
 
-#### security.selectionResetDelay
+#### security.incorrectSelectionResetDelay
 
-This option specifies the reset time in milliseconds for the widget after an incorrect icon has been selected. To disable this delay, set the option to `0`.
+This option specifies the time, in milliseconds, that the widget will wait before resetting itself after an incorrect icon has been selected. To disable this delay and allow immediate retries, set the option to `0`.
 
 <table>
   <tr>
@@ -748,7 +748,7 @@ This option specifies the reset time in milliseconds for the widget after an inc
   </tr>
 </table>
 
-#### security.loadingAnimationDelay
+#### security.loadingAnimationDuration
 
 This option specifies the duration, in milliseconds, for displaying a loading animation after a visitor selects an icon but before their answer is sent to the server for validation. To disable this delay, set the option to `0`.
 
