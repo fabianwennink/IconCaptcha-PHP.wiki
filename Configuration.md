@@ -104,8 +104,11 @@ If you are using Cloudflare to manage your DNS, you should use the `HTTP_CF_CONN
 This option contains all additional custom themes. Instructions about how to register custom themes can be found on the [Themes](/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/Themes) wiki page.
 
 #### token
+This option allows you to specify the class responsible for generating and validating challenge [CSRF (Cross-Site Request Forgery) tokens](https://en.wikipedia.org/wiki/Cross-site_request_forgery#Prevention). These tokens serve as an additional layer of security by ensuring that each request sent to the server includes a token for validation. If the token is either missing (when configured) or invalid, server requests will be denied. 
 
-TODO
+It's worth noting that if you are unable to execute PHP within your HTML page, this feature will not function and should be disabled. To disable this security measure, simply set the option to null.
+
+For more information about this token option, visit the [Token](Token) wiki page.
 
 <table>
   <tr>
@@ -152,7 +155,9 @@ In order to use any driver other than `session`, ensure that the correct [PDO dr
 </table>
 
 #### storage.connection
-TODO
+This option holds all the necessary information for the storage driver to establish a connection with the storage device. This array will be provided to the driver during its initialization process. By default, IconCaptcha includes database storage drivers that anticipate [database connection details or a connection string](Database-Storage) to be included here.
+
+In the case of a custom storage driver, you can define the required connection details for your specific driver within this configuration.
 
 #### storage.datetimeFormat
 This option specifies the format used to create formatted datetime values to use in database queries.
@@ -424,7 +429,9 @@ By automatically reducing the attempts counter, we prevent the issue where a vis
 </table>
 
 #### validation.attempts.storage.driver
-TODO
+This option allows you to specify a custom driver class to manage attempts and timeout data. By default, an internal driver that is compatible with the configured [`storage.driver`](Configuration#storagedriver) option will be used automatically. When using the `session` storage driver, the `SessionAttempts` driver is utilized. When utilizing any of the provided database storage drivers, the `PDOAttempts` driver is utilized.
+
+To implement your own custom driver, ensure it extends `\IconCaptcha\Attempts\Attempts::class` and implements all required functions.
 
 <table>
   <tr>
@@ -438,7 +445,7 @@ TODO
 </table>
 
 #### validation.attempts.storage.options
-TODO
+This option holds all the details for the attempts/timeouts driver to function. This array will be provided to the driver during its initialization process. If you use a custom attempts/timeouts driver, the default `table` and `purging` options may be deleted from this array, as these are only used by the provided drivers.
 
 #### validation.attempts.storage.options.table
 
@@ -478,7 +485,9 @@ All configuration options related to challenge data management.
 
 #### session.driver
 
-TODO
+This option allows you to specify a custom driver class to manage challenge data. By default, an internal driver that is compatible with the configured [`storage.driver`](Configuration#storagedriver) option will be used automatically. When using the `session` storage driver, the `ServerSession` driver is utilized. When utilizing any of the provided database storage drivers, the `PDOSession` driver is utilized.
+
+To implement your own custom session driver, ensure it extends `\IconCaptcha\Session\Session::class` and implements all required functions.
 
 <table>
   <tr>
@@ -492,7 +501,8 @@ TODO
 </table>
 
 #### session.options
-TODO
+This option holds all the details for the session driver to function. This array will be provided to the driver during its initialization process. If you use a custom session driver, the default `table` and `purging` options may be deleted from this array, as these are only used by the provided drivers. 
+Note that the `identifierTries` option **cannot** be deleted and must remain configured.
 
 #### session.options.table
 
