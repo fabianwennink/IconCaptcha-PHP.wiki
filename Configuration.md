@@ -67,7 +67,9 @@ The following options are all specified in the [captcha-config.php](https://gith
 All configuration options which do not specifically fall under any other category.
 
 #### iconPath
-This option specifies the directory path where the icon files are located. This path will vary depending on how you implement IconCaptcha. Make sure this path is correct and points to the icon folder, otherwise the server will be unable to generate a captcha challenge.
+This option specifies the directory path where the icon files are located. This path will vary depending on how you implement IconCaptcha. Make sure this path is correct and points to the assets folder, otherwise the server will be unable to generate a captcha challenge.
+
+If you've installed IconCaptcha using Composer, you may set this option to `null`. By default, the internal code will attempt to use the [included assets](https://github.com/fabianwennink/IconCaptcha-PHP/tree/master/assets) located in the package's vendor directory. However, if you've chosen to publish the included assets folder to your own project by using the `composer run-script publish-iconcaptcha-assets` command during setup, it becomes necessary to update this path to point to the correct folder in your project.
 
 <table>
   <tr>
