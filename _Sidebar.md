@@ -7,11 +7,17 @@ IconCaptcha 3
 
 ***
 IconCaptcha 4 (wip)
-
+- [Getting Started](Getting-Started)
+    - [Requirements](Getting-Started#requirements)
+    - [Installation](Getting-Started#installation)
+- [Implementation](Implementation)
+   - [PHP](Implementation#step-1-php)
+   - [HTML](Implementation#step-2-html)
+   - [Javascript](Implementation#step-3-javascript)
 - [Configuration](Configuration)
    - [PHP](Configuration#php)
    - [Javascript](Configuration#javascript)
-- Storage
+- [Storage](Storage)
     - [Database Storage](Database-Storage)
 - [Challenge Generator](Challenge-Generator)
 - [Validation](Validation)
