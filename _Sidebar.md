@@ -11,6 +11,8 @@ IconCaptcha 4 (wip)
 - [Configuration](Configuration)
    - [PHP](Configuration#php)
    - [Javascript](Configuration#javascript)
+- Storage
+    - [Database Storage](Database-Storage)
 - [Challenge Generator](Challenge-Generator)
 - [Validation](Validation)
    - [Reset Widget](Validation#reset-widget)
