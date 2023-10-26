@@ -109,7 +109,7 @@ Instead of having to define connection details and establish a new database conn
 If you wish to create your own PDO storage driver, ensure that your custom class extend the `PDOConnector` class and implements all required functions. The constructor of the base class will receive all details specified in the [`storage.connection`](Configuration#storageconnection) option.
 
 > [!IMPORTANT]
-> When using a PDO storage driver, ensure that compatible drivers are configured for both the session ([`session.driver`](https://github.com/fabianwennink/testing-wiki/wiki/Configuration#sessiondriver)) and the timeout/attempts processor ([`validation.attempts.storage.driver`](https://github.com/fabianwennink/testing-wiki/wiki/Configuration#validationattemptsstoragedriver)). Compatible drivers are either one of the provided drivers (`mysql`, `sqlsrv`, `pgsql`, `sqlite`), or drivers which can work with a storage object of type `PDOStorageInterface`.
+> When using a PDO storage driver, ensure that compatible drivers are configured for both the session ([`session.driver`](Configuration#sessiondriver)) and the timeout/attempts processor ([`validation.attempts.storage.driver`](Configuration#validationattemptsstoragedriver)). Compatible drivers are either one of the provided drivers (`mysql`, `sqlsrv`, `pgsql`, `sqlite`), or drivers which can work with a storage object of type `PDOStorageInterface`.
 
 To enable your custom storage driver, update the [`storage.driver`](Configuration#storagedriver) configuration option to use your class.
 
