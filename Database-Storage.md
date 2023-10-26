@@ -106,7 +106,10 @@ Instead of having to define connection details and establish a new database conn
 ```
 
 ## Custom database storage driver
-If you wish to create your own PDO storage driver, ensure that your custom class extend the `PDOConnector` class and implements all required functions. The constructor of the will receive all details specified in the [`storage.connection`](Configuration#storageconnection) option.
+If you wish to create your own PDO storage driver, ensure that your custom class extend the `PDOConnector` class and implements all required functions. The constructor of the base class will receive all details specified in the [`storage.connection`](Configuration#storageconnection) option.
+
+> [!IMPORTANT]
+> When using a PDO storage driver, ensure that compatible drivers are configured for both the session ([`session.driver`](https://github.com/fabianwennink/testing-wiki/wiki/Configuration#sessiondriver)) and the timeout/attempts processor ([`validation.attempts.storage.driver`](https://github.com/fabianwennink/testing-wiki/wiki/Configuration#validationattemptsstoragedriver)). Compatible drivers are either one of the provided drivers (`mysql`, `sqlsrv`, `pgsql`, `sqlite`), or drivers which can work with a storage object of type `PDOStorageInterface`.
 
 To enable your custom storage driver, update the [`storage.driver`](Configuration#storagedriver) configuration option to use your class.
 
@@ -133,22 +136,6 @@ class YourDatabaseConnector extends PDOConnector
         // ...
 
         return $dsn;
-    }
-}
-
-```
-
-Alternatively, if you are not using PDO, you can implement the `StorageInterface` as shown below. It's important to remember that when you do not use the `PDOConnector`, you will need to create your own drivers for storing session data (refer to [`session.driver`](Configuration#sessiondriver)) and timeouts (refer to [`validation.attempts.storage.driver`](Configuration#validationattemptsstoragedriver)) as well. The default drivers for these features are not compatible with a plain `StorageInterface` instance by default.
-
-```php
-use IconCaptcha\Storage\StorageInterface;
-
-class YourDatabaseConnector implements StorageInterface
-{
-    public function connect()
-    {
-        // Connect with your database storage device.
-        return $storageDevice;
     }
 }
 ```
