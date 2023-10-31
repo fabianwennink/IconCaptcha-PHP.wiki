@@ -2,9 +2,9 @@
 Hooks are events that will be executed at different stages in the server-side code. These hooks allow you to, as the name suggests, hook into different stages and alter their outcome or perform actions based on them. All hooks must be defined in their own classes, which must implement the required interfaces. The path to these classes must be configured in the config file.
 
 ### `init` hook
-This hook is called when a challenge is requested, and it plays a vital role in determining whether to serve a challenge to the visitor or complete the captcha process immediately.
+This hook is called when a challenge is requested, and can play an important role in determining whether to serve a challenge to the visitor or complete the captcha process immediately.
 
-To create a custom class for this hook, it must implement the `InitHookInterface` interface. This interface ensures that your class contains the required method to handle this specific hook. Below is an example of how you can implement the hook in a custom class.
+To create a custom class for this hook, it must implement the `\IconCaptcha\Challenge\Hooks\InitHookInterface` interface. This interface ensures that your class contains the required method to handle this specific hook. Below is an example of how you can implement the hook in a custom class.
 
 ```php
 use IconCaptcha\Challenge\Hooks\InitHookInterface;
@@ -18,6 +18,7 @@ class CustomInitHook implements InitHookInterface
         // For example, you can check the visitor's IP to decide whether to autocomplete the captcha.
 
         // Return TRUE to autocomplete, FALSE to serve a challenge.
+        return true;
     }
 }
 ```
@@ -31,7 +32,7 @@ To configure the 'init' hook, you need to specify it in the `hook` section of th
 ### `generation` hook
 This hook is called after a challenge image has been generated and allows you to make additional modifications to the generated image. This can include applying filters, adding random noise, or implementing other custom alterations to increase the challenge's difficulty.
 
-To create a custom class for the 'generation' hook, it must implement the `GenerationHookInterface` interface. This interface ensures that your class contains the required method to handle this specific hook. Below is an example of how you can implement the hook in a custom class.
+To create a custom class for the 'generation' hook, it must implement the `\IconCaptcha\Challenge\Hooks\GenerationHookInterface` interface. This interface ensures that your class contains the required method to handle this specific hook. Below is an example of how you can implement the hook in a custom class.
 
 ```php
 use IconCaptcha\Challenge\Hooks\GenerationHookInterface;
@@ -39,7 +40,7 @@ use IconCaptcha\Session\SessionInterface;
 
 class CustomGenerationHook implements GenerationHookInterface
 {
-    public function generationHook(array $request, SessionInterface $session, array $options, $image)
+    public function generate(array $request, SessionInterface $session, array $options, $image)
     {
         // Your custom image manipulation logic goes here.
         // For example, you can apply filters or add noise to the generated image.
@@ -52,7 +53,9 @@ class CustomGenerationHook implements GenerationHookInterface
     private function applyCustomModifications($image)
     {
         // Your custom image manipulation logic goes here.
+
         // Return the modified image.
+        return $image;
     }
 }
 ```
@@ -64,9 +67,9 @@ To configure the 'generation' hook, you need to specify it in the `hook` section
 ```
 
 ### `selection` hook
-The 'selection' hook is an important feature that allows you to intervene when a visitor interacts with the captcha. This hook contains two functions: one for handling correct selections and another for incorrect selections. You can use these functions to perform specific actions when a visitor either correctly selects the icon (resulting in a successful completion of the captcha) or makes an incorrect selection.
+The 'selection' hook is allows you to perform actions based on a visitor's interaction with the captcha. This hook contains two functions: one for handling correct selections and another for incorrect selections. You can use these functions to perform specific actions when a visitor either correctly selects the icon (resulting in a successful completion of the captcha) or makes an incorrect selection.
 
-To create a custom class for the 'selection' hook, you must implement the `SelectionHookInterface` interface. This interface includes two functions as described above. Each function allows you to define custom logic for handling the respective actions.
+To create a custom class for the 'selection' hook, you must implement the `\IconCaptcha\Challenge\Hooks\SelectionHookInterface` interface. This interface includes two functions as described above. Each function allows you to define custom logic for handling the respective actions.
 
 ```php
 use IconCaptcha\Challenge\Hooks\SelectionHookInterface;
