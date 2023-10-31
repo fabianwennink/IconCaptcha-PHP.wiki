@@ -105,7 +105,7 @@ Instead of having to define connection details and establish a new database conn
 ]
 ```
 
-## Custom database storage driver
+## Custom driver
 If you wish to create your own PDO storage driver, ensure that your custom class extend the `PDOConnector` class and implements all required functions. The constructor of the base class will receive all details specified in the [`storage.connection`](Configuration#storageconnection) option.
 
 > [!IMPORTANT]
@@ -123,7 +123,7 @@ To enable your custom storage driver, update the [`storage.driver`](Configuratio
 The code snippet below shows an example driver implementing the `PDOConnector` base class.
 
 ```php
-use IconCaptcha\Storage\Database\PDOConnector;
+use IconCaptcha\Storage\Database\Connectors\PDOConnector;
 
 class YourDatabaseConnector extends PDOConnector
 {
