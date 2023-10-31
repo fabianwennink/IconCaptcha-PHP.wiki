@@ -135,18 +135,18 @@ To further protect your form, a CSRF token (generated with PHP) may be added as 
 </form>
 
 <!-- Include the assets. Change the paths accordingly or use the CDN assets. -->
-<link href="/path/to/assets/css/icon-captcha.min.css" rel="stylesheet" type="text/css">
-<script src="/path/to/assets/js/icon-captcha.min.js" type="text/javascript"></script>
+<link href="/path/to/assets/css/iconcaptcha.min.css" rel="stylesheet" type="text/css">
+<script src="/path/to/assets/js/iconcaptcha.min.js" type="text/javascript"></script>
 ```
 
 ### CDN
-Instead of loading the `icon-captcha.min.css` stylesheet and `icon-captcha.min.js` script from your own server, you may also opt for using a CDN.
+Instead of loading the `iconcaptcha.min.css` stylesheet and `iconcaptcha.min.js` script from your own server, you may also opt for using a CDN.
 
 ```html
-<link href="https://cdn.jsdelivr.net/gh/fabianwennink/iconcaptcha-widget/dist/css/icon-captcha.min.css@4.0.0" rel="stylesheet" type="text/css">
-<script src="https://cdn.jsdelivr.net/gh/fabianwennink/iconcaptcha-widget/dist/js/icon-captcha.min.js@4.0.0" type="text/javascript"></script>
+<link href="https://cdn.jsdelivr.net/gh/fabianwennink/iconcaptcha-widget@4.0.0/dist/css/iconcaptcha.min.css" rel="stylesheet" type="text/css">
+<script src="https://cdn.jsdelivr.net/gh/fabianwennink/iconcaptcha-widget@4.0.0/dist/js/iconcaptcha.min.js" type="text/javascript"></script>
 ```
-Please note that when using a CDN, you gain the convenience of faster content delivery but should be aware of a minor loss of control over the loaded content in the browser. This is because the content is retrieved from a remote server rather than your own. While CDNs are generally reliable, it's advisable to be cautious and trust reputable CDN providers to minimize potential security risks. Used as an example, [jsDelivr](https://www.jsdelivr.com/) is a highly reliable CDN with [strong backing from reputable companies](https://www.jsdelivr.com/sponsors) such as Cloudflare, and is capable of serving cached scripts from GitHub repositories. **The decision to use a CDN is at your discretion.**
+When using a CDN, you should be aware of the minor loss of control over the loaded content. This is because content is retrieved from a remote server rather than your own. It's advisable to only trust reputable CDN providers. Used as an example, [jsDelivr](https://www.jsdelivr.com/) is a highly reliable CDN with [strong backing from reputable companies](https://www.jsdelivr.com/sponsors), and is capable of serving scripts directly from GitHub repositories.
 
 ## Step 3: JavaScript
 After having prepared your form, it's time to render the widget. To do so, you should add the code shown below to your webpage. Make sure to place it below the `<script>` and `<style>` tags shown in the HTML code example above, as the `icon-captcha.min.js` script **must** be loaded first.
