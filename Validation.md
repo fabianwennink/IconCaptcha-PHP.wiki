@@ -40,11 +40,11 @@ if(!empty($_POST)) {
 ```
 
 ## Reset widget
-You can manually reset either a specific widget or all captcha widgets on a webpage to meet your specific requirements.
+You can manually reset either all captcha widgets on a webpage or reset a specific widget. Refreshing a widget will invalidate the challenge and rebuild the widget.
 
-To reset all rendered widgets on the page, simply call the `IconCaptcha.reset()` function from your JavaScript code. This action will restore all widgets to their initial state.
+To reset all rendered widgets on the page, simply call the `IconCaptcha.reset()` function from your JavaScript code. This action will restore all widgets to their initial state. 
 
-If you wish to reset a particular widget, provide the widget's unique identifier as an argument to the reset function, like this: `IconCaptcha.reset('5fd3c68181999b447d4c89df5818e8e3ed9142dc')`. This will reset only the specified widget while leaving others unchanged.
+If you wish to reset a specific widget, provide the widget's unique identifier as an argument to the reset function, like this: `IconCaptcha.reset('5fd3c68181999b447d4c89df5818e8e3ed9142dc')`. This will reset only the specified widget while leaving others unchanged.
 
 ## Error handling
 If the validation process fails, you can determine the cause by examining the error code within the response. You can retrieve this error code by using the `getErrorCode` function of the validation object, like this: `$validation->getErrorCode()`. Below, you'll find a list of possible error codes that you may encounter. It's important to implement your own error handling mechanisms for these events.
@@ -52,10 +52,10 @@ If the validation process fails, you can determine the cause by examining the er
 | Error Code | Description |
 | ---------- | ----------- |
 | `empty-request` | The request or form being validated is either empty or invalid. |
-| `unsolved-challenge` | The form was submitted before the visitor had successfully solved the captcha challenge. |
+| `unsolved-challenge` | The form was submitted before the visitor had solved the captcha challenge. |
 | `expired-challenge` | The form was submitted, but the challenge had already expired, rendering the submission invalid. |
 | `invalid-challenge` | The submitted form contains an invalid or unrecognized challenge, suggesting possible tampering with the widget. |
-| `missing-or-invalid-widget-id` | The submitted form lacks the necessary widget identifier, making it impossible to verify the existence of the widget. |
+| `missing-or-invalid-widget-id` | The submitted form does not contain the required widget identifier, making it impossible to verify the existence of the widget. |
 | `missing-or-invalid-challenge-id` | The submitted form does not contain the required challenge identifier, preventing verification of the challenge's existence. |
 | `invalid-security-token` | The submitted form is missing the configured [CSRF token](Configuration#token), causing the form to be rejected and not processed. |
 | `detected-bot` | An action typically associated with bots or automated scripts has been detected. |
