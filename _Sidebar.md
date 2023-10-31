@@ -17,7 +17,7 @@ IconCaptcha 4 (WIP)
 - [Configuration](Configuration)
    - [PHP](Configuration#php)
    - [Javascript](Configuration#javascript)
-- [Storage](Storage)
+- Storage
     - [Database Storage](Database-Storage)
 - [Session](Session)
 - [Challenge Generator](Challenge-Generator)
