@@ -1,5 +1,5 @@
 ## Strings
-You have the flexibility to customize the text strings used by IconCaptcha within your JavaScript code during initialization. This allows you to change the language displayed in the widgets to suit your needs. Below you'll find all text strings that can be modified, including their default values.
+You have the option to customize the text strings used in the widget within your JavaScript code. This allows you to change the language displayed in the widgets to suit your needs. Below you'll find all text strings that can be modified, including their default values.
 
 | Text string | Default value |
 | ------ | ------ |
@@ -13,7 +13,9 @@ You have the flexibility to customize the text strings used by IconCaptcha withi
 | `messages.timeout.subtitle` | You made too many incorrect selections. |
 
 ## Configuration
-The code below shows how you can modify these text strings during the widget initialization process. The text strings are part of the widget configuration.
+The code below shows how you can modify these text strings. The text strings are part of the widget configuration, which must be passed to the `init` function during initialization.
+
+If you do not wish to modify the strings, you may leave out the `messages` property of the object completely, as the default values will be used in that case.
 
 ```js
 IconCaptcha.init('.iconcaptcha-widget', {
