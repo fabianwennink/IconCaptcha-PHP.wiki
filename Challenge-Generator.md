@@ -1,7 +1,7 @@
-This option specifies the generator class to use for creating challenge images. 
+A generator is responsible for generating challenge images and providing it back to the challenge processor. You may either use one of the provided generators, or implement your own if you wish to do so.
 
 ## Provided generators
-Generators for the `GD` and `Imagick` extensions are available by default. To use either of these generators, ensure that either the [GD extension](https://www.php.net/manual/en/book.image.php) or [ImageMagick](https://www.php.net/manual/en/book.imagick.php) is installed and enabled for image processing.
+Generators for the `GD` and `Imagick` extensions are available by default. To use either of these generators, ensure that the [GD extension](https://www.php.net/manual/en/book.image.php) or [ImageMagick](https://www.php.net/manual/en/book.imagick.php) is installed and enabled for image processing.
 
 The GD generator is located at `\IconCaptcha\Challenge\Generators\GD::class`, and the Imagick generator is located at `\IconCaptcha\Challenge\Generators\Imagick::class`.
 
@@ -12,7 +12,7 @@ The generator can be configured in the [PHP configuration](Configuration#challen
 ```
 
 ## Custom generator
-If you wish to create your own generator, ensure that your custom generator class extends the `AbstractImageGenerator` class and implements all required functions. The `AbstractImageGenerator` base class implements the interface `ImageGeneratorInterface`, which contains the function definitions which must be implemented.
+If you wish to create your own generator, ensure that your custom generator class extends the `\IconCaptcha\Challenge\Image\AbstractImageGenerator` class and implements all required functions. The `AbstractImageGenerator` base class implements the interface `\IconCaptcha\Challenge\Image\ImageGeneratorInterface`, which contains the function definitions which must be implemented.
 
 ```PHP
 use IconCaptcha\Challenge\Image\AbstractImageGenerator;
