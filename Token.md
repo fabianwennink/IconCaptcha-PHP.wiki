@@ -2,10 +2,10 @@ The token feature is an additional security layer that helps protect your captch
 
 ## Understanding CSRF
 CSRF is a type of security vulnerability that can lead to unauthorized actions being performed on behalf of a user without their consent.
-CSRF attacks typically occur when a malicious website tricks a user's browser into making a request to another website. To prevent such attacks, web applications use [CSRF tokens](https://en.wikipedia.org/wiki/Cross-site_request_forgery#Prevention). These tokens are unique, random values generated on the server and associated with a user's session. They must be included in every form or request submitted by the user. When the server receives a request, it checks if the included CSRF token matches the one stored in the user's session. If they match, the request is considered valid; otherwise, it's rejected.
+CSRF attacks typically occur when a malicious website tricks a user's browser into making a request to another website. To prevent such attacks, web applications use [CSRF tokens](https://en.wikipedia.org/wiki/Cross-site_request_forgery#Prevention). These tokens are unique, random values generated on the server and associated with a user's session. They must be included in every form or request submitted by the user. When the server receives a request, it checks if the included CSRF token matches the one stored in the user's session. If they match, the request is considered valid, otherwise it's rejected.
 
 ## Default token class
-The included token class, located at `\IconCaptcha\Token\IconCaptchaToken::class`, uses [server sessions](https://www.w3schools.com/php/php_sessions.asp) to store CSRF tokens. While rendering a token, the class tries to start a server session on its own using `session_start()` in case none has been started yet. 
+The included token class, located at `\IconCaptcha\Token\IconCaptchaToken::class`, uses server sessions to store CSRF tokens. While rendering a token, the class tries to start a server session on its own using `session_start()` in case none has been started yet. 
 
 The generated token will be rendered as a hidden HTML input element with the name `_iconcaptcha-token` and a random string value with the length of 32.
 
@@ -27,7 +27,7 @@ If you don't want to use the token feature, or if your application already has i
 
 
 ## Creating a custom class
-It is possible to create your own custom token class for generating and validating CSRF tokens if you wish to do so. Ensure that your custom class extends the `AbstractToken` class and implements the interface `TokenInterface`, which contains the function definitions which must be implemented.
+It is possible to create your own custom token class for generating and validating CSRF tokens if you wish to do so. Ensure that your custom class extends the `\IconCaptcha\Token\AbstractToken` class and implements the interface `\IconCaptcha\Token\TokenInterface`, which contains the function definitions which must be implemented.
 
 To configure IconCaptcha to use your custom class, set the `token` option to the fully-qualified class name as shown below.
 
