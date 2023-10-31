@@ -1,7 +1,7 @@
 ## Requirements
 For IconCaptcha to function correctly, the following requirements must be met before proceeding with the installation.
 
-* __PHP__ 7.4 or newer (tested up to 8.2)
+* PHP 7.4 or newer (tested up to 8.2)
 * Have the [JSON extension](https://www.php.net/manual/en/json.installation.php) installed and enabled.
 * Have the [GD extension](https://www.php.net/manual/en/book.image.php) or [ImageMagick](https://www.php.net/manual/en/book.imagick.php) installed and enabled.
 
@@ -62,7 +62,7 @@ If you're unable to use Composer or prefer a manual installation, follow these s
 
 **While the PHP package includes all the necessary client-side assets, it's possible that these assets may not always be the most up-to-date version. To guarantee that your project uses the latest version, proceed with steps 5 to 8.**
 
-5. Download the latest compatible release (same major version) of the [IconCaptcha client-side package](https://github.com/fabianwennink/IconCaptcha-Plugin-Front-End/releases).
+5. Download the latest compatible release (same major version) of the [IconCaptcha client-side package](https://github.com/fabianwennink/IconCaptcha-Widget/releases).
 
 6. Move the `/dist/js` and `/dist/css` folders from the client-side package into the `/iconcaptcha/assets/client` folder.
 
