@@ -26,9 +26,9 @@ To register your custom theme, you need to configure it in the configuration (ch
 
 ## Icons
 
-By default, the icon theme colors `light` and `dark` are available. The icons can be found in the `/dist/icons` folder of the client-side package, or the `/assets/icons` folder of the PHP package. If you wish to add any other icon color, you must copy all the icons from either the `light` or `dark` folder to a new folder, and use photo editing software to change the icons into your desired color.
+The icons used in this project are made by [BlendIcons](https://blendicons.com/), and in particular, their [Light](https://blendicons.com/free-icons/light) icon set is used. When adding additional icons, ensure they have a dimension of 30x30 and are in True color format. In total, IconCaptcha comes with 250 icons and you have the flexibility to add your own.
 
-You have the flexibility to expand the set of icons. The icons used in this project are made by [Streamline](https://streamlinehq.com), and in particular, their [Ultimate Light](https://www.streamlinehq.com/icons/streamline-light) icon set is used. When adding additional icons, ensure they have a dimension of 30x30 and are in True color format.
+By default, the icon theme colors `light` and `dark` are available. The icons can be found in the `/dist/icons` folder of the client-side package, or the `/assets/icons` folder of the PHP package. If you wish to add any other icon color, you must copy all the icons from either the `light` or `dark` folder to a new folder, and use photo editing software to change the icons into your desired color. You may also download the custom collection of icons [directly from their website](https://blendicons.com/free-icons/shared-collection/iCo344).
 
 For reference:
 - Captcha theme `light` uses the `light` icon set, which contains **black** icons.
