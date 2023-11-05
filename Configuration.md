@@ -47,7 +47,7 @@ Configuration options:
 - [Javascript](#javascript)
    - [general.validationPath](#generalvalidationpath)
    - [general.fontFamily](#generalfontfamily)
-   - [general.credits](#generalcredits)
+   - [general.showCredits](#generalshowcredits)
    - [security.clickDelay](#securityclickdelay)
    - [security.hoverDetection](#securityhoverdetection)
    - [security.enableInitialMessage](#securityenableinitialmessage)
@@ -652,7 +652,7 @@ This option allows you to set the font family used by the widget. Leaving it bla
   </tr>
 </table>
 
-#### general.credits
+#### general.showCredits
 
 Control the visibility of the widget's credits element. The credits section, displayed at the bottom of the widget, includes the text 'IconCaptcha' with a hyperlink leading to either this wiki or the demo page. Hiding the credits retains the HTML, but makes it visible only to web crawlers, hiding it from regular website visitors.
 
@@ -661,15 +661,11 @@ Control the visibility of the widget's credits element. The credits section, dis
 <table>
   <tr>
     <th>Expected value type</th>
-    <td><code>string</code></td>
+    <td><code>boolean</code></td>
   </tr>
   <tr>
     <th>Default value</th>
-    <td><code>'show'</code></td>
-  </tr>
-  <tr>
-    <th>Available values</th>
-    <td><code>'show'</code> or <code>'hide'</code></td>
+    <td><code>true</code></td>
   </tr>
 </table>
 
