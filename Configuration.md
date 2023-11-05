@@ -654,7 +654,7 @@ This option allows you to set the font family used by the widget. Leaving it bla
 
 #### general.credits
 
-Control the visibility of the widget's credits element. The credits section, displayed at the bottom of the widget, includes the text 'IconCaptcha' with a hyperlink leading to either this wiki or the demo page. Hiding the credits retains the HTML, but makes it visible only to web crawlers, hiding it from regular website visitors. Disabling the credits removes both the display and the HTML.
+Control the visibility of the widget's credits element. The credits section, displayed at the bottom of the widget, includes the text 'IconCaptcha' with a hyperlink leading to either this wiki or the demo page. Hiding the credits retains the HTML, but makes it visible only to web crawlers, hiding it from regular website visitors.
 
 **I respectfully request that you keep the credits visible.**
 
@@ -669,7 +669,7 @@ Control the visibility of the widget's credits element. The credits section, dis
   </tr>
   <tr>
     <th>Available values</th>
-    <td><code>'show'</code>, <code>'hide'</code> or <code>'disabled'</code></td>
+    <td><code>'show'</code> or <code>'hide'</code></td>
   </tr>
 </table>
 
