@@ -1,12 +1,4 @@
-IconCaptcha 3
-- [Requirements](How-To-Use#requirements)
-- [Download](How-To-Use#download)
-- [Usage](How-To-Use#usage)
-- [Configuration](How-To-Use#options)
-- [Themes](How-To-Use#custom-themes)
-
-***
-IconCaptcha 4 (WIP)
+IconCaptcha 4
 - [Getting Started](Getting-Started)
     - [Requirements](Getting-Started#requirements)
     - [Installation](Getting-Started#installation)
@@ -29,3 +21,12 @@ IconCaptcha 4 (WIP)
 - [Token](Token)
 - [Themes](Themes)
 - [Localization](Localization)
+
+---
+
+IconCaptcha 3 (outdated)
+- [Requirements](How-To-Use#requirements)
+- [Download](How-To-Use#download)
+- [Usage](How-To-Use#usage)
+- [Configuration](How-To-Use#options)
+- [Themes](How-To-Use#custom-themes)
