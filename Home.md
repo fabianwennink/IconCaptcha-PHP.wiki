@@ -1,21 +1,26 @@
-# IconCaptcha Wiki
-For information on how to set up and configure IconCaptcha, please check the Wiki pages:
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://i.imgur.com/k8sIUQI.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://i.imgur.com/RMUALSz.png">
+    <img alt="IconCaptcha Logo" src="https://i.imgur.com/RMUALSz.png">
+</picture>
 
-* [How To Use](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use) - A guide on how to set up and use IconCaptcha.
-  * [Requirements](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#requirements) - A list of requirements to get IconCaptcha working properly on your website.
-  * [Download](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#download) - Information on how to download the required client-side and server-side packages.
-  * [Usage](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#usage) - Details on how to implement IconCaptcha in both the client-side and server-side.
-    * [HTML](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#html)
-    * [JavaScript/jQuery](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#javascript--jquery)
-    * [PHP](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#php)
-  * [Options](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#options) - All available configuration options, including their meaning and default values.
-    * [PHP](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#php-1)
-    * [JavaScript/jQuery](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#javascript--jquery-1)
-  * [Messages](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#messages) - All the localization strings used in IconCaptcha.
-    * [PHP](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#php-2)
-    * [JavaScript/jQuery](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#javascript--jquery-2)
-  * [Events](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#events) - All client-side events which are triggered at various points in the captcha process.
-  * [Custom Themes](https://github.com/fabianwennink/IconCaptcha-Plugin-jQuery-PHP/wiki/How-To-Use#custom-themes) - Details on how to implement and enable custom themes.
+<strong>A self-hosted, customizable, easy-to-implement and user-friendly captcha.</strong>
 
-### Updating IconCaptcha
-IconCaptcha has no automated updating system in place. It's the responsibility of the developers who implement IconCaptcha into their websites to regularly check this GitHub repository for updates, and to manually update IconCaptcha when a new version has been released. **To get a notification about a new version release, please 'watch' this repository by clicking on the 'Watch' button in the top right corner of this page**.
+### [▶ Try the live demo here!](https://www.fabianwennink.nl/projects/IconCaptcha/#!demonstration)
+
+---
+
+For instructions on installing, setting up, and configuring IconCaptcha, be sure to explore the wiki pages:
+
+* [Requirements](Getting-Started#requirements) - A list of requirements to get IconCaptcha working properly.
+* [Installation](Getting-Started#installation) - Instructions on how to install/download IconCaptcha.
+* [Implementing](Implementation) - Step-by-step instructions on how to implement IconCaptcha.
+* [Configuration](Configuration) - Explanation of all available configuration options.
+* [Storage](Storage) - Details about all storage options.
+* [Challenge Generator](Challenge-Generator) - Information about how to implement a custom challenge generator.
+* [Validation](Validation) - Explanation of the validation process and error handling.
+* [Attempts & Timeouts](Attempts-&-Timeouts) - Information about attempt thresholds and timeouts.
+* [Hooks & Events](Hooks-&-Events) - Overview of events which are triggered at different stages in the captcha process.
+* [Token](Token) - Information about the usage of the optional widget security token.
+* [Themes](Themes) - Details on creating and setting up custom themes.
+* [Localization](Localization) - Details on how to customize the localization strings.
