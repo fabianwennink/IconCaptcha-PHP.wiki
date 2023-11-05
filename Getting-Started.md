@@ -49,6 +49,7 @@ php vendor/fabianwennink/iconcaptcha/scripts/publish-server-assets.php
 If you're unable to use Composer or prefer a manual installation, follow these steps.
 
 1. Download the latest release of [IconCaptcha for PHP](https://github.com/fabianwennink/IconCaptcha-PHP/releases).
+    - Ensure you download the zip file named `IconCaptcha-x.x.x.manual-install.zip` from the release, rather than cloning the source code.
 
 2. Unpack the content of the downloaded archive to a location on your computer or server.
     - Verify that the unpacked IconCaptcha for PHP folder contains the `/vendor` folder. We will utilize the pre-optimized autoloader generated with Composer to load IconCaptcha into your application. The classes in the project are structured according to the [PSR-4](https://www.php-fig.org/psr/psr-4) standard, so you can also use your own autoloader or include the files directly in your code.
