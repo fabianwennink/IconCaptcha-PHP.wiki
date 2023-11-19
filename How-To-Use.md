@@ -1,3 +1,6 @@
+>[!WARNING]
+> IconCaptcha v3 is outdated. Please [update](https://github.com/fabianwennink/IconCaptcha-PHP/blob/master/UPGRADING.md) to IconCaptcha v4 to receive the latest features and security updates.
+
 ## Requirements
 * __PHP__ >= __5.6__ with the <a href="https://www.php.net/manual/en/book.image.php" target="_blank" rel="nofollow noreferrer noopener">GD</a> extension installed and enabled.
 
