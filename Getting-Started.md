@@ -83,6 +83,9 @@ As a last check, verify that the `/iconcaptcha` folder contains the following it
 /vendor/
 ```
 
+> [!IMPORTANT]
+> **The included vendor folder expects the source files to be located in the `/src` folder. Renaming or moving the folder around will break the included vendor folder.**
+
 All required files should now be available in your application and you can proceed with the the implementation step below.
 
 ## Implementation
