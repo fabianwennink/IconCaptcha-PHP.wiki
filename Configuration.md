@@ -707,7 +707,7 @@ This option determines whether hover-click protection should be activated. When 
 
 This option specifies whether to display the initial 'verify that you are human' screen to the visitor, requiring them to initialize the captcha. Enabling this feature enhances security by ensuring that a user interacts with the captcha, and also helps reduce server load. To immediately load a challenge from the server upon page load, set this option to `false`. Note that disabling this feature is not recommended.
 
-Please also note that, if the captcha widget is configured to automatically invalidate the challenge (see PHP [`validation.inactivityExpiration`](#validationinactivityexpiration) or [`validation.completionExpiration`](#validationcompletionexpiration) features), the initial widget screen **will be shown again** regardless of the value of `displayInitialMessage`.
+**Please also note that, when setting the option to `false`, you may want to disable the PHP [`validation.inactivityExpiration`](#validationinactivityexpiration) feature. Leaving it enabled will automatically reset the widget/fetch a new challenge after a set amount of time of inactivity. However, the benefits of this option - resetting to the initial widget state - is mostly lost due to the initial widget screen being skipped.**
    
 <table>
   <tr>
