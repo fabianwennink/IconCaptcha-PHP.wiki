@@ -165,7 +165,7 @@ Both plain JavaScript and jQuery are supported and function exactly the same. Us
             general: {
                 endpoint: '/captcha-request.php', // required, change the path accordingly.
                 fontFamily: 'inherit',
-                credits: 'show',
+                showCredits: true,
             },
             security: {
                 interactionDelay: 1500,
